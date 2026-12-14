@@ -1,4 +1,6 @@
 @import 'config';
+@import 'home';
+@import 'menu';
 
 body {
   background: $primary-color;
@@ -52,5 +54,5 @@ footer {
   right: 1rem;
   text-align: right;
   padding: 1rem;
-  color: fff;
+  color: set-text-color($primary-color);
 }
