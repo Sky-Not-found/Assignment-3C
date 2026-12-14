@@ -5,6 +5,16 @@
     @return map-get($font-weights, $weight-name);
 }
 
+@mixin flexcenter($direction) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: $direction;
+}
+
+@mixin theme($light-theme: true) {
+
+}
 
 body {
     background: $primary-color;
@@ -13,6 +23,7 @@ body {
 
 
 .main {
+   @include flexcenter(column);
     width: 80%;
     margin: 0 auto;
 
